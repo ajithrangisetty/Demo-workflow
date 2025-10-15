@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1396982_demo_w_0_workflow_request_table" version="2" view="workspace-demo_workflow_management-0">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>211ed2f383987210fd33cfd6feaad36f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>priority</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>291ed2f383987210fd33cfd6feaad36f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>assigned_to</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>2d1ed2f383987210fd33cfd6feaad36f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_created_on</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>211ed2f383987210fd33cfd6feaad370</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_created_by</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>251ed2f383987210fd33cfd6feaad370</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_on</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>291ed2f383987210fd33cfd6feaad370</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_by</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>2d1ed2f383987210fd33cfd6feaad370</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_mod_count</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>211ed2f383987210fd33cfd6feaad371</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>manager_approval</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>8</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>251ed2f383987210fd33cfd6feaad371</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>qa_approval</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>9</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>291ed2f383987210fd33cfd6feaad371</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>status</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>10</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>2d1ed2f383987210fd33cfd6feaad371</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>completion_date</element>
+            <list_id display_value="x_1396982_demo_w_0_workflow_request_table" element="NULL" name="x_1396982_demo_w_0_workflow_request_table" parent="NULL" relationship="NULL" sys_domain="global" view="d30e52f3ee98721099f2a667a1908b41">a11ed2f383987210fd33cfd6feaad36d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>11</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_id>211ed2f383987210fd33cfd6feaad372</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1396982_demo_w_0_workflow_request_table</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 06:24:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a11ed2f383987210fd33cfd6feaad36d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1396982_demo_w_0_workflow_request_table</sys_name>
+            <sys_package display_value="Demo_workflow_management" source="x_1396982_demo_w_0">68479fa58358f210fd33cfd6feaad3a7</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Demo_workflow_management">68479fa58358f210fd33cfd6feaad3a7</sys_scope>
+            <sys_update_name>sys_ui_list_x_1396982_demo_w_0_workflow_request_table_workspace-demo_workflow_management-0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 06:24:44</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Demo_workflow_management 0" name="workspace-demo_workflow_management-0">d30e52f3ee98721099f2a667a1908b41</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

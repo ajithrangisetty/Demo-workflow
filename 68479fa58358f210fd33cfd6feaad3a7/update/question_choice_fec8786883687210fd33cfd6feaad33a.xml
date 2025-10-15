@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <misc>0</misc>
+        <order>200</order>
+        <published_ref/>
+        <question display_value="Department">c21674e083687210fd33cfd6feaad3bb</question>
+        <rec_misc>0</rec_misc>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 06:58:02</sys_created_on>
+        <sys_id>fec8786883687210fd33cfd6feaad33a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audit</sys_name>
+        <sys_package display_value="Demo_workflow_management" source="x_1396982_demo_w_0">68479fa58358f210fd33cfd6feaad3a7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Demo_workflow_management">68479fa58358f210fd33cfd6feaad3a7</sys_scope>
+        <sys_update_name>question_choice_fec8786883687210fd33cfd6feaad33a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 06:58:02</sys_updated_on>
+        <text>Audit</text>
+        <value>Audit</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=fec8786883687210fd33cfd6feaad33a"/>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>misc</field>
+        <id>fec8786883687210fd33cfd6feaad33a</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 06:58:02</sys_created_on>
+        <sys_id>a4e834a883687210fd33cfd6feaad38b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 06:58:02</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>rec_misc</field>
+        <id>fec8786883687210fd33cfd6feaad33a</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 06:58:02</sys_created_on>
+        <sys_id>6ce834a883687210fd33cfd6feaad38a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 06:58:02</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
+</record_update>

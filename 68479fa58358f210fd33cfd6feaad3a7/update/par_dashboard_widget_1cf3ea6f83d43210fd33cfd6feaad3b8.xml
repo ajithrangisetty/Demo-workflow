@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">ca6ed6a783d43210fd33cfd6feaad399</canvas>
+        <component display_value="Filter">226449101138d0dff1abe0e1566c8b2a</component>
+        <component_props>{"filterId":"1j6sms164os4s1srgmec","filterName":"Filter","filterComponentType":"multiselect","datasource":{"type":"table","payload":{"field":"priority","table":"x_1396982_demo_w_0_workflow_request_table","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"priority","table":"x_1396982_demo_w_0_workflow_request_table","primaryKey":"sys_id"}}],"defaultSelectedItems":[],"cascadingConfig":{"filtersFollowing":[],"filterM2MConfigurations":[]},"defaultSelectedDateRange":{"range":""},"dateFilterView":"calendar-reldates","sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","enableClearFilter":true,"primaryActionLabel":"Apply","maxElements":500,"filterConfigurations":"@state.parFilters","cascadeScope":"0a6ed6a783d43210fd33cfd6feaad396","isDashboard":true,"id":"targets","value":[{"type":"table","payload":{"field":"priority","table":"x_1396982_demo_w_0_workflow_request_table","primaryKey":"sys_id"}}],"noDebounce":true,"propLabel":"Data to filter"}</component_props>
+        <h>4</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 12:11:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1cf3ea6f83d43210fd33cfd6feaad3b8</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Demo_workflow_management" source="x_1396982_demo_w_0">68479fa58358f210fd33cfd6feaad3a7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Demo_workflow_management">68479fa58358f210fd33cfd6feaad3a7</sys_scope>
+        <sys_update_name>par_dashboard_widget_1cf3ea6f83d43210fd33cfd6feaad3b8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-07 04:59:13</sys_updated_on>
+        <visualization/>
+        <w>7</w>
+        <widget_props/>
+        <x>41</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>

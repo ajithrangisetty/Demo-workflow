@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>chrome_header</name>
+        <page display_value="Demo_workflow_management">3246d48a4d107610f5229e99b38e0bdb</page>
+        <required_translations>[]</required_translations>
+        <route display_value="Search Page">cf46188ab9107610da044d8688407202</route>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 10:02:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>be46d48a481076107de4450a573e80e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_header</sys_name>
+        <sys_package display_value="Demo_workflow_management" source="x_1396982_demo_w_0">68479fa58358f210fd33cfd6feaad3a7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Demo_workflow_management">68479fa58358f210fd33cfd6feaad3a7</sys_scope>
+        <sys_update_name>sys_ux_page_property_be46d48a481076107de4450a573e80e2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 10:02:10</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1396982_demo_w_0.3246d48a4d107610f5229e99b38e0bdb.route.chrome_header.cf46188ab9107610da044d8688407202</unique_name>
+        <value>{&#13;
+    "privatePage":{&#13;
+       "searchEnabled": false&#13;
+    }&#13;
+}&#13;
+</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=be46d48a481076107de4450a573e80e2"/>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_datasource">
+    <sys_ux_composite_data_m2m_datasource action="INSERT_OR_UPDATE">
+        <dataset display_value="Custom Portal Landing - My Tasks Dataset">4f46d48a7c1076104430e130e15752f2</dataset>
+        <datasource display_value="Custom Portal Landing - My Tasks Datasource (Task table)">0b46d48acc107610860c5962cbb900f1</datasource>
+        <sys_class_name>sys_ux_composite_data_m2m_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 10:02:10</sys_created_on>
+        <sys_id>cf46d48a191076109dfe20dd4a85d6f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Demo_workflow_management" source="x_1396982_demo_w_0">68479fa58358f210fd33cfd6feaad3a7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Demo_workflow_management">68479fa58358f210fd33cfd6feaad3a7</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_datasource_cf46d48a191076109dfe20dd4a85d6f0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 10:02:10</sys_updated_on>
+    </sys_ux_composite_data_m2m_datasource>
+</record_update>

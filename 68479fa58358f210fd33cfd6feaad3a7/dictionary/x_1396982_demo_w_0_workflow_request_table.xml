@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d788d7298358f210fd33cfd6feaad337" label="workflow Request table" max_length="40" name="x_1396982_demo_w_0_workflow_request_table" text_index="true" type="collection">
+        <element label="completion Date" max_length="40" name="completion_date" type="calendar_date_time"/>
+        <element label="Description" max_length="40" name="description" type="string"/>
+        <element choice="3" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Submitted" sequence="0" value="submitted"/>
+                <element inactive_on_update="false" label="Quality check" sequence="4" value="quality_check"/>
+                <element inactive_on_update="false" label="Manager Approval" sequence="1" value="manager_approval"/>
+                <element inactive_on_update="false" label="completed" sequence="5" value="completed"/>
+                <element inactive_on_update="false" label="Reported" sequence="6" value="reported"/>
+                <element inactive_on_update="false" label="Assigned" sequence="2" value="assigned"/>
+                <element inactive_on_update="false" label="In progress" sequence="3" value="in_progress"/>
+            </choice>
+        </element>
+        <element choice="3" label="QA Approval" max_length="40" name="qa_approval" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approved" sequence="0" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="1" value="rejected"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Request ID" mandatory="true" max_length="40" name="number" type="string"/>
+        <element label="Assigned to" max_length="32" name="assigned_to" reference="x_1396982_demo_w_0_workflow_request_table" type="reference"/>
+        <element choice="3" label="Priority" mandatory="true" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="0" value="high"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="Low" sequence="2" value="low"/>
+            </choice>
+        </element>
+        <element choice="3" label="Request Type" mandatory="true" max_length="40" name="request_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Hardware" sequence="0" value="hardware"/>
+                <element inactive_on_update="false" label="Software" sequence="1" value="software"/>
+                <element inactive_on_update="false" label="Access" sequence="2" value="access"/>
+            </choice>
+        </element>
+        <element choice="3" label="Manager Approval" max_length="40" name="manager_approval" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="1" value="rejected"/>
+                <element inactive_on_update="false" label="Sent Back" sequence="2" value="sent_back"/>
+                <element inactive_on_update="false" label="Approved" sequence="0" value="approved"/>
+            </choice>
+        </element>
+        <element active="false" label="Requested By" max_length="32" name="requested_by" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="requested_by"/>
+        </index>
+    </element>
+</database>
